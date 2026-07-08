@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zumbo.Authentication", "Zumbo.Authentication/Zumbo.Authentication.csproj", "{7875DD57-6569-46C2-9B85-B177F2A4DD6E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{ABF54B25-2ADD-4F72-85BC-4DC80EA3DAFF}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zumbo.Administration", "Zumbo.Administration\Zumbo.Administration.csproj", "{A078A5E1-2AE6-4909-855A-69AF6078FD29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zumbo.Board", "Zumbo.Board\Zumbo.Board.csproj", "{764A6AE1-1D6A-4464-9E5F-EC74C54CD605}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zumbo.Infrastructure", "Zumbo.Infrastructure\Zumbo.Infrastructure.csproj", "{F63197BD-1F70-454E-8F01-F566F98E1145}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7875DD57-6569-46C2-9B85-B177F2A4DD6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7875DD57-6569-46C2-9B85-B177F2A4DD6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7875DD57-6569-46C2-9B85-B177F2A4DD6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7875DD57-6569-46C2-9B85-B177F2A4DD6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A078A5E1-2AE6-4909-855A-69AF6078FD29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A078A5E1-2AE6-4909-855A-69AF6078FD29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A078A5E1-2AE6-4909-855A-69AF6078FD29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A078A5E1-2AE6-4909-855A-69AF6078FD29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{764A6AE1-1D6A-4464-9E5F-EC74C54CD605}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{764A6AE1-1D6A-4464-9E5F-EC74C54CD605}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{764A6AE1-1D6A-4464-9E5F-EC74C54CD605}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{764A6AE1-1D6A-4464-9E5F-EC74C54CD605}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F63197BD-1F70-454E-8F01-F566F98E1145}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F63197BD-1F70-454E-8F01-F566F98E1145}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F63197BD-1F70-454E-8F01-F566F98E1145}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F63197BD-1F70-454E-8F01-F566F98E1145}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

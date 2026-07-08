@@ -1,0 +1,13 @@
+﻿services:
+  zumbo.administration:
+    image: zumbo.administration
+    build:
+      context: .
+      dockerfile: Zumbo.Administration/Dockerfile
+
+  zumbo.board:
+    image: zumbo.board
+    build:
+      context: .
+      dockerfile: Zumbo.Board/Dockerfile
+

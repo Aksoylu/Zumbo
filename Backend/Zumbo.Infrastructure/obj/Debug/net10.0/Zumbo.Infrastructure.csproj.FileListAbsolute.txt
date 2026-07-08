@@ -1,0 +1,13 @@
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/bin/Debug/net10.0/Zumbo.Infrastructure.deps.json
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/bin/Debug/net10.0/Zumbo.Infrastructure.dll
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/bin/Debug/net10.0/Zumbo.Infrastructure.pdb
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.csproj.AssemblyReference.cache
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.AssemblyInfoInputs.cache
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.AssemblyInfo.cs
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.sourcelink.json
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.dll
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/refint/Zumbo.Infrastructure.dll
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/Zumbo.Infrastructure.pdb
+/Users/umitaksoylu/Documents/Repositories/Zumbo/Backend/Zumbo.Infrastructure/obj/Debug/net10.0/ref/Zumbo.Infrastructure.dll
